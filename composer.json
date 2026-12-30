@@ -115,7 +115,7 @@
     "extra": {
         "symfony": {
             "allow-contrib": false,
-            "require": "8.2.*"
+            "require": "8.3.*"
         }
     },
     "minimum-stability": "dev",
